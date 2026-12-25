@@ -349,3 +349,5 @@ Although WorkMate AI implements the core HR and IT helpdesk functionalities, the
 - **Automated Testing:** The current evaluation includes manual test cases. Automated regression tests can be added to validate agent behavior consistently.
 - **Voice Interaction:** Voice functionality currently relies on browser-provided speech recognition and speech synthesis APIs. Additional browser compatibility and error handling can be explored.
 - **Ticket Creation:** A helpdesk ticket creation feature can be integrated to allow employees to raise HR or IT support requests directly through the assistant.
+  
+## Evaluation Note: These results reflect the tested scenarios and do not guarantee production-level security or accuracy.
