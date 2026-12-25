@@ -1,0 +1,26 @@
+
+COMPANY IT POLICY
+Company: NovaTech Solutions
+Document ID: IT-001
+Version: 1.0
+
+1. PASSWORD RESET
+Employees who forget their company account password must contact the IT Helpdesk.
+Employees must never share their passwords with anyone.
+IT staff will verify employee identity before resetting passwords.
+
+2. LAPTOP SECURITY
+Company laptops must be protected with a password or approved authentication method.
+Employees must lock their laptops whenever they leave their workstations.
+
+3. SOFTWARE INSTALLATION
+Employees must obtain IT approval before installing unapproved software.
+Only software authorized by the company may be installed on company devices.
+
+4. PHISHING EMAILS
+Employees must not click suspicious links or download unexpected attachments.
+Suspicious emails should be reported to the IT Helpdesk.
+
+5. DATA SECURITY
+Employees must not share confidential company information with unauthorized individuals.
+Company data must only be stored using approved company systems.

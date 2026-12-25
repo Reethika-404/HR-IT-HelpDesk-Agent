@@ -1,0 +1,10 @@
+python-dotenv
+google-genai
+chromadb
+sentence-transformers
+pypdf
+fastapi
+unicorn[standard]
+langgraph
+psycopg[binary]
+mcp[cli]<2

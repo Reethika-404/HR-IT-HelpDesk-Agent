@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HR & IT Assistant</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+    <div class="app-container">
+
+        <aside class="sidebar">
+
+<div class="sidebar-header">
+
+    <button class="brand-icon" id="sidebarToggle"
+        title="Hide sidebar" aria-label="Hide sidebar">
+    H
+</button>
+
+    <div class="brand">
+      <!-- <div class="brand-icon">H</div> -->
+        <div>
+            <h2>HR & IT Assistant</h2>
+            <!-- <p>for your support</p> -->
+        </div>
+    </div>
+
+</div>
+<button class="new-chat-btn" id="newChatBtn">
+    <span>＋</span>
+    <span>New conversation</span>
+</button>
+
+        </aside>
+
+        <main class="main-content">
+
+            
+<header class="topbar">
+    <div class="topbar-left">
+      <button class="brand-icon sidebar-restore"
+        id="sidebarRestore"
+        title="Show sidebar"
+        aria-label="Show sidebar">
+    H
+     </button>
+        <div class="header-title">
+            <h2 class="Helpdeskicon">✦ Helpdesk Assistant</h2>
+            <!-- <p>For your Support</p> -->
+        </div>
+    </div>
+
+    <div class="avatar">W</div>
+</header>
+
+
+            <section class="chat-area" id="chatArea">
+
+                <div class="welcome-message" id="welcomeMessage">
+                    <div class="welcome-icon">✦</div>
+                    <h1>How can I help you?</h1>
+                    <p>
+                        Ask me anything about HR policies,
+                        employee leave or IT support.
+                    </p>
+
+                    <div class="suggestions">
+                        <button class="suggestion">
+                            What is the annual leave policy?
+                        </button>
+                        <button class="suggestion">
+                            What should I do if I forget my password?
+                        </button>
+                        <button class="suggestion">
+                            How do I report a phishing email?
+                        </button>
+                    </div>
+                </div>
+
+            </section>
+
+            <div class="input-section">
+                <div class="input-container">
+                    <textarea
+                        id="userInput"
+                        placeholder="Ask  HR/IT Assistant anything..."
+                        rows="1"
+                    ></textarea>
+
+                    <div class="input-actions">
+                        <button id="micBtn" title="Speak your question">
+                            🎙
+                        </button>
+                        <button id="sendBtn" title="Send message">
+                            ↑
+                        </button>
+                    </div>
+                </div>
+
+                <p class="disclaimer">
+                    AI can make mistakes. Verify important information.
+                </p>
+            </div>
+
+        </main>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
